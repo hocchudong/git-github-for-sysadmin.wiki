@@ -108,7 +108,8 @@ Keeping these things in mind will help you buy the best product for your beloved
 
 And now, let us tackle the top options one by one. You will definitely be guided well whether which product is the best to choose by these reviews. 
 
-   **1. Hiccapop Toddler Travel Bed – Best Quality, Lightweight Product for Home, Grandma's, Vacation, or Camping **
+ 1. Hiccapop Toddler Travel Bed – Best Quality, Lightweight Product for Home, Grandma's, Vacation, or Camping 
+![Best Toddler Bed for Travel](https://images-na.ssl-images-amazon.com/images/I/71gGtYurUbL._SL1500_.jpg)
 
 Whether it is a night sleepover, going to the grandma's house, holiday vacation, or camping trip, this travel bed could be any mom's best friend. Convenience at its finest! 
 
@@ -116,29 +117,25 @@ One of the best quality mattresses you'll bump into the market, this Toddler Tra
 
 Though, the plastic smell is very strong. 
 
-Pros
-Cons
-High-quality, durable mattress 
-Very travel-friendly 
-Easy to inflate and deflate 
-Transitional bed 
-Can sustain lots of wear and tear and weight 
-Ideal for home, grandma's, vacation, and camping 
-
-| Name | Price | 
-|--------------|-------|
-| Hiccapop Inflatable Toddler Travel Bed | $$ |
+| Pros | Cons | 
+|---------------------|---------------------|
+| * High-quality, durable mattress  | * The plastic has a strong smell  |
+| * Very travel-friendly  |   |
+| * Easy to inflate and deflate  |   |
+| * Transitional bed  |   |
+| * Can sustain lots of wear and tear and weight  |   |
+| * Ideal for home, grandma's, vacation, and camping  |   |
 
 
-
-
-The plastic has a strong smell 
-
-The Shrunks Toddler Travel Bed – Best Portable Product for Travel or Home Use 
+2. The Shrunks Toddler Travel Bed – Best Portable Product for Travel or Home Use 
+![Best Toddler Bed for Travel](https://images-na.ssl-images-amazon.com/images/I/61GkiN%2BCjWL._SL1500_.jpg)
 
 Still can't decide whether to buy a foldable toddler bed or an inflatable one? Let the Shrunks Toddler Travel Bed be your middle ground option! You can either use it to leave at your grandparents for overnight sleep or an inflatable mattress for travel use. 
+
 It can be disassembled at 7.7 pounds and folded up densely, which makes for less-hassle transportation. The bed can be tucked and comes with built-in guardrails to make sure it won't slip off your kiddos. It is such a significant investment that will last a good few years. 
+
 However, you may encounter issues while pumping the bed. 
+
 Pros
 Cons
 Comfortable material 
@@ -149,26 +146,33 @@ Great for sleepovers, hotels, travels, and for toddlers transitioning to large b
 
 Some issues while pumping the bed 
 
-Leachco BumpZZZ Travel Bed – Best Lightweight, Padded Portable Product for Napping, Playing, or Lounging 
+| Pros | Cons | 
+|---------------------|---------------------|
+| * Comfortable material  | * Some issues while pumping the bed  |
+| * No creaky noises  |   |
+| * Easy to inflate  |   |
+| * Includes tuck-in sheets facility  |   |
+| * Great for sleepovers, hotels, travels, and for toddlers transitioning to large beds  |   |
 
-
+3. Leachco BumpZZZ Travel Bed – Best Lightweight, Padded Portable Product for Napping, Playing, or Lounging 
+![Best Toddler Bed for Travel](https://images-na.ssl-images-amazon.com/images/I/719LzdebSEL._SL1500_.jpg)
 
 If inflating a bed doesn't suit you, then this product is your best choice. This Travel Bed is a lightweight, soft folding bed together with bumpers about the sides. 
+
 Made in the US with 100% polyurethane foam, 100% polyester, 35% cotton and 65% polyester, or 50% cotton and 50% polyester, this bed has outer and inner padding that helps prevent potential injury among kids in case of accidental falls. Aside from giving a comfortable sleep, it also offers good safety to the toddler's neck and back. It is light to carry and simple to set up, plus the padding is easy to remove for easy cleanup. 
+
 The downsides, though, is that it is pricey, and the stitching could tear after a few times. 
-Pros
-Cons
-Safe and comfortable
-Easy to carry and set up 
-Has comfy side bumpers 
-Lightweight 
-Easy to wash 
-Versatile use 
 
-Expensive 
-The mattress's stitching rips easily 
+| Pros | Cons | 
+|---------------------|---------------------|
+| * Safe and comfortable  | * Expensive  |
+| * Easy to carry and set up  | * The mattress's stitching rips easily  |
+| * Has comfy side bumpers  |   |
+| * Lightweight  |   |
+| * Easy to wash  |   |
+| * Versatile use  |   |
 
-AeroBed Air Mattress – Best Budget-Friendly Product for Twin Toddlers
+4. AeroBed Air Mattress – Best Budget-Friendly Product for Twin Toddlers
 
 If you have twins and want to save for a toddler bed for travel without compromising the quality, then I suggest you need AeroBed Air Mattress. It contains a lot of incredible features which are professionally designed to offer security to the little ones as well as complete convenience to the parents. 
 It is made of hefty wearing PVC along with electronically fused seams to ensure long-term investment. Inflating and deflating the mattress is not an issue, as well. The fitted, thick, washable mattress pad has beautifully designed stars and moons. 
