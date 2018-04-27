@@ -17,87 +17,105 @@ For a quick glance of the products that I will recommend later in this post, tak
 | AeroBed Air Mattress for Kid | $$ | 4.2 |
 | KidCo Peapod | $$ | 4.1 |  
 
-Hiccapop Inflatable Toddler Travel Bed  
+**What is a Toddler Bed?**
 
-$$
-
-4.7
-
-The Shrunks Toddler Travel Bed 
-
-$$
-
-4.5
-
-Leachco BumpZZZ Travel Bed 
-
-$$$
-
-4.5
-
-AeroBed Air Mattress for Kids 
-
-$$
-
-4.2
-
-KidCo Peapod 
-
-$$ 
-
-4.1
-
-What is a Toddler Bed?
 First, you need to know what a toddler bed is exactly. Never think that this is the same with a crib. In its most straightforward definition, toddler travel bed is described as a portable bed that is used by a toddler. It doesn’t have high walls at all. 
+
 Also, toddler bed could be described as a fold up bed, and there are several types to choose from. Some might be an air mattress for toddler use, and others are mattresses which fold straight out. You might find options that need assembly first before use. 
+
 You must consider the activity level and personality of the kid before you decide on which kind of toddler bed to buy. You don’t want a hassle trip with your kid, right? So, a toddler travel bed is the best solution!
-Types of Toddler Travel Beds
+
+**Types of Toddler Travel Beds**
+
 As said earlier, there are different types of travel toddler beds out in the market today, and with that, it is crucial that you know each of them. Why? Only because for you to choose the right item for you and the best one to your child as well, 
+
 These types are the following:
-Inflatable Toddler Bed
+
+**Inflatable Toddler Bed**
+
 These types are some of the best as well as most common options today. They are the same with the air mattress. They are easy to pack and carry around too. Inflatable toddler beds could come with a hand or electric pump in inflating and deflating the bed. 
+
 Besides, these beds could either be self-inflatable or might require you to use a pump. Based on the child’s preference, these beds are indeed comfortable, or not for some. 
- Foldable Toddler Bed
+
+**Foldable Toddler Bed**
+
 Another type of toddler bed is the foldable one which functions like the foldable chair. These beds are great for road trips, visits to grandpas and camping as well. They are a bit bulky and might not be suitable for your air travels. And the inflatable types are a lot easier to pack up. 
+
 These toddler beds are considered to be more comfortable compared to the inflatable types as they have a supporting back, but the inflatable beds don’t have. Some of the foldable beds are very easy to use, but others might need an assembly first. However, they don’t pack easily though. 
-Pop-up Sleep Tent
+
+**Pop-up Sleep Tent**
+
 And finally, these types of toddler beds aren’t that prevalent. However, the good thing about this is that they are very easy to put together and they would offer a dedicated space for the toddler to rest and sleep. 
 At the end of the day, it is your decision whether which one of the types discussed will meet your needs. 
-Travel Bed vs Travel Crib
+
+****Travel Bed vs Travel Crib****
+
+
 I have also mentioned earlier that travel bed and travel crib are two different things. If you aren’t able to find travel toddler bed, then a travel crib could be a great alternative. Still, this will depend on the size, age and preferences of the kid. 
+
 Once you have a one-year-old kid, or if you want a travel bed for a two-year-old, travel crib could be the best option since it is designed to be more crib-like and would do a better job of keeping the kid contained. 
+
 On the other hand, if your child prefers sleeping in a single bed or toddler bed at home, you might choose the fold away toddler bed instead. It will suit the child for longer and is cheaper and more compact compared to a travel crib mainly if you want for an air mattress for toddlers. 
+
 The child’s need is always considered!
-Benefits of Toddler Travel Bed
+
+**Benefits of Toddler Travel Bed**
+
 Here are some of the benefits that you can reap out of using the best toddler travel bed:
-The kids could sleep in a safe bed that is age appropriate.
-You don’t need to limit booking family rooms as you travel. 
-The kids would have a sleeping environment that they are familiar with. 
-There is also a spare foldable toddler bed once at home. 
-You can have a variety of options making it a lot easier to pick something which the kids like. 
-Toddler beds are more compact making the travel light and hassle-free. 
-Important Features to Look For
+
+- The kids could sleep in a safe bed that is age appropriate.
+
+- You don’t need to limit booking family rooms as you travel. 
+
+- The kids would have a sleeping environment that they are familiar with. 
+
+- There is also a spare foldable toddler bed once at home. 
+
+- You can have a variety of options making it a lot easier to pick something which the kids like. 
+
+- Toddler beds are more compact making the travel light and hassle-free. 
+
+**Important Features to Look For**
+
 And before you pay for a toddler travel bed, consider the following features:
-Ease of Transport
+
+**Ease of Transport**
+
 It might be difficult to fit in the car or take on the plane if you choose a product that is too big or bulky. You must look for something which could be compactly stored and will offer some carrying case along with a handle so that you could wear it on the shoulder. Your hands will be free to accommodate other things. 
-Lightweight
+
+**Lightweight**
+
 Of course, you might not want an overly heavy to carry around the bed. It should be carried with one hand. 
-Easy to Clean
+
+**Easy to Clean**
 Pick a product that is easy to wipe down and sanitize. 
-Comfortable
+
+**Comfortable**
+
 It should be comfortable to use as this would ensure the kid to get great sleep though they aren’t at home. 
-Breathable
+
+**Breathable**
+
 The toddler travel bed must be breathable particularly during summer months. You want the child to remain nice during their sleep. 
-Safe
+
+**Safe**
+
 Indeed, organic materials are excellent! This will ensure that the child will not come in contact with hazardous chemicals or materials. The organic materials are also great for kids with sensitive skin and in need to rest on a hypoallergenic bed. 
+
 Keeping these things in mind will help you buy the best product for your beloved toddler!
-Reviews of the Best Toddler Bed for Travel 
+
+**Reviews of the Best Toddler Bed for Travel**
+
 And now, let us tackle the top options one by one. You will definitely be guided well whether which product is the best to choose by these reviews. 
-Hiccapop Toddler Travel Bed – Best Quality, Lightweight Product for Home, Grandma's, Vacation, or Camping 
+
+   **1. Hiccapop Toddler Travel Bed – Best Quality, Lightweight Product for Home, Grandma's, Vacation, or Camping **
 
 Whether it is a night sleepover, going to the grandma's house, holiday vacation, or camping trip, this travel bed could be any mom's best friend. Convenience at its finest! 
+
 One of the best quality mattresses you'll bump into the market, this Toddler Travel Bed is made up of 40 percent vinyl which helps in minimizing any possibilities of dripping and perforating, as well as made of velvet flocked which allows in assuring a comfortable sleep anytime. Safety bumpers are included for added security, plus the mattress can be easily changed into the transition bed if your child has reached a new age level. Merely alter them on the travel bed, and you're on the go! 
+
 Though, the plastic smell is very strong. 
+
 Pros
 Cons
 High-quality, durable mattress 
@@ -106,6 +124,13 @@ Easy to inflate and deflate
 Transitional bed 
 Can sustain lots of wear and tear and weight 
 Ideal for home, grandma's, vacation, and camping 
+
+| Name | Price | 
+|--------------|-------|
+| Hiccapop Inflatable Toddler Travel Bed | $$ |
+
+
+
 
 The plastic has a strong smell 
 
